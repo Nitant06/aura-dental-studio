@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --color-brand: #0f766e; /* Clinical Teal-700 */
+  --color-brand-dark: #115e59; /* Hover / Primary CTA */
+  --color-brand-soft: #f0fdfa; /* Subtle section tint */
+  --color-ink: #0f172a; /* Slate-900 headings */
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+}

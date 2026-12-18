@@ -1,0 +1,1055 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Aura Dental Studio — Pain-free modern dentistry in Indiranagar, Bengaluru. Estimate treatment costs and book your slot on WhatsApp in 60 seconds."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Aura Dental Studio | Pain-Free Modern Dentistry"
+    />
+    <meta
+      property="og:description"
+      content="Check instant treatment cost estimates and book your dental appointment on WhatsApp in 60 seconds."
+    />
+    <meta
+      property="og:url"
+      content="https://aura-dental.nitant-dev.workers.dev/"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <title>Aura Dental Studio | Pain-Free Modern Dentistry</title>
+
+    <!-- Inline SVG favicon (prevents 404 in Wrangler dev) -->
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f766e'/%3E%3Cpath d='M16 7c-3.5 0-6 2.3-6 5.6 0 2.5 1.1 4.6 1.8 7.5.5 2 1 3.9 2.2 3.9 1 0 1.4-1.8 2-3.4.6 1.6 1 3.4 2 3.4 1.2 0 1.7-1.9 2.2-3.9.7-2.9 1.8-5 1.8-7.5C22 9.3 19.5 7 16 7z' fill='white'/%3E%3C/svg%3E"
+    />
+
+    <!-- Google Font: Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./css/output.css" />
+  </head>
+
+  <body
+    class="bg-white pb-20 font-sans text-slate-700 antialiased selection:bg-brand-soft selection:text-brand md:pb-0"
+  >
+    <!-- ================= STICKY HEADER ================= -->
+    <header
+      class="sticky top-0 z-40 border-b border-slate-200/80 bg-white/95 backdrop-blur-md"
+    >
+      <div
+        class="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6 lg:px-8"
+      >
+        <!-- Brand Logo -->
+        <a
+          href="#"
+          class="flex items-center gap-2.5 rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+        >
+          <span
+            class="flex h-9 w-9 items-center justify-center rounded-xl bg-brand text-white shadow-xs"
+            aria-hidden="true"
+          >
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12 3c-3.3 0-5.7 2.2-5.7 5.3 0 2.4 1 4.4 1.7 7.1.5 1.9 1 3.6 2.1 3.6.9 0 1.3-1.7 1.9-3.2.6 1.5 1 3.2 1.9 3.2 1.1 0 1.6-1.7 2.1-3.6.7-2.7 1.7-4.7 1.7-7.1C17.7 5.2 15.3 3 12 3z"
+              />
+            </svg>
+          </span>
+          <div class="leading-tight">
+            <span class="block text-base font-bold tracking-tight text-ink"
+              >Aura Dental</span
+            >
+            <span class="block text-[11px] font-medium text-slate-500"
+              >Indiranagar, Bengaluru</span
+            >
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="Primary" class="hidden items-center gap-7 md:flex">
+          <a
+            href="#treatments"
+            class="text-sm font-medium text-slate-600 transition hover:text-brand"
+          >
+            Treatments
+          </a>
+          <a
+            href="#estimate"
+            class="text-sm font-medium text-slate-600 transition hover:text-brand"
+          >
+            Estimate
+          </a>
+          <a
+            href="#doctors"
+            class="text-sm font-medium text-slate-600 transition hover:text-brand"
+          >
+            Doctors
+          </a>
+          <a
+            href="#reviews"
+            class="text-sm font-medium text-slate-600 transition hover:text-brand"
+          >
+            Reviews
+          </a>
+        </nav>
+
+        <!-- Right CTA + Mobile Menu Button -->
+        <div class="flex items-center gap-2.5">
+          <a
+            href="#estimate"
+            class="inline-flex items-center justify-center rounded-xl bg-brand px-4 py-2 text-sm font-semibold text-white shadow-xs transition hover:bg-brand-dark focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+          >
+            Book Visit
+          </a>
+
+          <button
+            id="menu-toggle"
+            type="button"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+            class="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-slate-200 text-slate-700 transition hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand md:hidden"
+          >
+            <!-- Hamburger icon -->
+            <svg
+              id="icon-open"
+              class="h-5 w-5"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M4 6h16M4 12h16M4 18h16"
+              />
+            </svg>
+            <!-- Close icon -->
+            <svg
+              id="icon-close"
+              class="hidden h-5 w-5"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M6 18L18 6M6 6l12 12"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Drawer -->
+      <nav
+        id="mobile-menu"
+        aria-label="Mobile"
+        class="hidden border-t border-slate-100 bg-white px-4 pt-2 pb-5 shadow-md md:hidden"
+      >
+        <div class="flex flex-col gap-1">
+          <a
+            href="#treatments"
+            class="rounded-lg px-3 py-2.5 text-sm font-semibold text-slate-700 hover:bg-brand-soft hover:text-brand"
+          >
+            Treatments
+          </a>
+          <a
+            href="#estimate"
+            class="rounded-lg px-3 py-2.5 text-sm font-semibold text-slate-700 hover:bg-brand-soft hover:text-brand"
+          >
+            Cost Estimator & Booking
+          </a>
+          <a
+            href="#doctors"
+            class="rounded-lg px-3 py-2.5 text-sm font-semibold text-slate-700 hover:bg-brand-soft hover:text-brand"
+          >
+            Meet Our Doctors
+          </a>
+          <a
+            href="#reviews"
+            class="rounded-lg px-3 py-2.5 text-sm font-semibold text-slate-700 hover:bg-brand-soft hover:text-brand"
+          >
+            Patient Reviews
+          </a>
+        </div>
+
+        <div class="mt-3 flex flex-col gap-2 border-t border-slate-100 pt-3">
+          <a
+            data-whatsapp-quick
+            href="#estimate"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-brand px-4 py-3 text-sm font-semibold text-white transition hover:bg-brand-dark"
+          >
+            Book on WhatsApp
+          </a>
+          <a
+            data-clinic-phone
+            href="tel:+919876543210"
+            class="inline-flex w-full items-center justify-center rounded-xl border border-slate-200 px-4 py-2.5 text-sm font-semibold text-ink transition hover:bg-slate-50"
+          >
+            Call +91 98765 43210
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- ================= HERO SECTION ================= -->
+      <section
+        class="relative overflow-hidden bg-gradient-to-b from-brand-soft via-white to-white pt-10 pb-14 sm:pt-14 lg:pt-16 lg:pb-20"
+      >
+        <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div class="grid items-center gap-10 lg:grid-cols-12 lg:gap-12">
+            <!-- Hero Copy -->
+            <div class="lg:col-span-6">
+              <div
+                class="inline-flex items-center gap-2 rounded-full border border-teal-200 bg-white px-3.5 py-1.5 text-xs font-semibold text-brand shadow-xs"
+              >
+                <span
+                  class="h-2 w-2 rounded-full bg-emerald-500"
+                  aria-hidden="true"
+                ></span>
+                <span>Same-Day Appointments Available • Indiranagar</span>
+              </div>
+
+              <h1
+                class="mt-5 text-4xl font-extrabold tracking-tight text-ink sm:text-5xl lg:leading-[1.12]"
+              >
+                Pain-Free Dental Care,
+                <span class="text-brand">Booked in 60 Seconds.</span>
+              </h1>
+
+              <p
+                class="mt-4 max-w-xl text-base leading-relaxed text-slate-600 sm:text-lg"
+              >
+                Transparent pricing before you sit in the chair. Check your
+                estimated treatment cost online and confirm your preferred slot
+                directly on WhatsApp—zero waiting room surprises.
+              </p>
+
+              <!-- Primary & Secondary CTAs -->
+              <div class="mt-7 flex flex-col gap-3 sm:flex-row sm:items-center">
+                <a
+                  data-whatsapp-quick
+                  href="#estimate"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center justify-center gap-2.5 rounded-xl bg-brand px-6 py-3.5 text-base font-semibold text-white shadow-sm transition hover:bg-brand-dark focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+                >
+                  <svg
+                    class="h-5 w-5"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M12.03 2C6.51 2 2.03 6.48 2.03 12c0 1.77.46 3.49 1.34 5.01L2 22l5.12-1.34A9.96 9.96 0 0012.03 22c5.52 0 10-4.48 10-10S17.55 2 12.03 2zm5.82 14.12c-.25.7-1.45 1.34-2 1.42-.51.08-1.17.11-1.89-.12-.44-.14-1-.33-1.72-.64-3.03-1.31-5.01-4.38-5.16-4.58-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.06-2.52.28-.3.61-.38.81-.38h.58c.19 0 .44-.07.69.53.25.6.86 2.1.94 2.25.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.4-.46.53-.15.15-.31.31-.13.61.18.3.79 1.3 1.7 2.11 1.17 1.04 2.15 1.37 2.45 1.52.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.68-.15.28.1 1.77.83 2.07.98.3.15.5.23.58.35.08.13.08.73-.17 1.43z"
+                    />
+                  </svg>
+                  Book on WhatsApp
+                </a>
+
+                <a
+                  href="#estimate"
+                  class="inline-flex items-center justify-center gap-2 rounded-xl border border-slate-300 bg-white px-6 py-3.5 text-base font-semibold text-ink shadow-xs transition hover:border-brand/40 hover:bg-brand-soft/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+                >
+                  Estimate Treatment Cost
+                  <span aria-hidden="true">↓</span>
+                </a>
+              </div>
+
+              <!-- Clinic Hours Micro-Meta -->
+              <p
+                class="mt-4 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs font-medium text-slate-500"
+              >
+                <span data-clinic-hours>Mon–Sat: 9:30 AM – 8:00 PM</span>
+                <span aria-hidden="true">•</span>
+                <span>Zero consultation fee with same-day treatment</span>
+              </p>
+            </div>
+
+            <!-- Hero Visual Card (Aspect-ratio locked to prevent CLS) -->
+            <div class="relative lg:col-span-6">
+              <div
+                class="relative overflow-hidden rounded-3xl border border-teal-100 bg-gradient-to-br from-teal-800 via-brand to-teal-600 shadow-lg aspect-[4/3]"
+              >
+                <!-- Replace with your compressed WebP photo at public/assets/images/hero-clinic.webp -->
+                <img
+                  id="hero-photo"
+                  src="./assets/images/hero-clinic.webp"
+                  alt="Modern bright treatment suite at Aura Dental Studio"
+                  width="800"
+                  height="600"
+                  fetchpriority="high"
+                  class="h-full w-full object-cover"
+                />
+
+                <!-- Graceful Fallback shown automatically if hero-clinic.webp hasn't been added yet -->
+                <div
+                  id="hero-photo-fallback"
+                  class="hidden absolute inset-0 flex-col items-center justify-center p-8 text-center text-white"
+                >
+                  <div
+                    class="flex h-16 w-16 items-center justify-center rounded-2xl bg-white/15 backdrop-blur-xs"
+                  >
+                    <svg
+                      class="h-9 w-9 text-white"
+                      viewBox="0 0 24 24"
+                      fill="currentColor"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M12 3c-3.3 0-5.7 2.2-5.7 5.3 0 2.4 1 4.4 1.7 7.1.5 1.9 1 3.6 2.1 3.6.9 0 1.3-1.7 1.9-3.2.6 1.5 1 3.2 1.9 3.2 1.1 0 1.6-1.7 2.1-3.6.7-2.7 1.7-4.7 1.7-7.1C17.7 5.2 15.3 3 12 3z"
+                      />
+                    </svg>
+                  </div>
+                  <p class="mt-4 text-lg font-bold">Aura Dental Studio Suite</p>
+                  <p class="mt-1 max-w-xs text-xs text-teal-100">
+                    Drop a compressed clinic photo at
+                    <code class="rounded bg-black/20 px-1.5 py-0.5"
+                      >public/assets/images/hero-clinic.webp</code
+                    >
+                  </p>
+                </div>
+
+                <!-- Floating Next-Slot Conversion Pill -->
+                <div
+                  class="absolute right-4 bottom-4 left-4 flex items-center justify-between gap-3 rounded-2xl border border-white/60 bg-white/95 p-3.5 shadow-md backdrop-blur-md sm:left-auto sm:min-w-[270px]"
+                >
+                  <div class="flex items-center gap-3">
+                    <span
+                      class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-brand-soft text-brand"
+                    >
+                      <svg
+                        class="h-5 w-5"
+                        fill="none"
+                        viewBox="0 0 24 24"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        aria-hidden="true"
+                      >
+                        <path
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"
+                        />
+                      </svg>
+                    </span>
+                    <div>
+                      <p
+                        class="text-[11px] font-semibold uppercase tracking-wide text-slate-500"
+                      >
+                        Next Open Slot
+                      </p>
+                      <p class="text-sm font-bold text-ink">Today • 5:30 PM</p>
+                    </div>
+                  </div>
+                  <a
+                    href="#estimate"
+                    class="rounded-lg bg-brand-soft px-3 py-1.5 text-xs font-bold text-brand transition hover:bg-brand hover:text-white"
+                  >
+                    Claim
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ================= COMPACT TRUST BAR ================= -->
+          <div
+            class="mt-10 grid grid-cols-2 gap-3 rounded-2xl border border-slate-200/90 bg-white p-4 shadow-xs sm:p-5 lg:mt-14 lg:grid-cols-4 lg:gap-6"
+          >
+            <div class="flex items-center gap-3">
+              <span
+                class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-amber-50 text-amber-600 font-bold"
+              >
+                ★
+              </span>
+              <div>
+                <p class="text-sm font-bold text-ink">
+                  <span data-clinic-rating>4.9</span>/5 Google Rating
+                </p>
+                <p class="text-xs text-slate-500">
+                  <span data-clinic-reviews>420+</span> verified patients
+                </p>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-3">
+              <span
+                class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-brand-soft text-brand font-bold"
+              >
+                12+
+              </span>
+              <div>
+                <p class="text-sm font-bold text-ink">Years Experience</p>
+                <p class="text-xs text-slate-500">MDS Specialist Team</p>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-3">
+              <span
+                class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-brand-soft text-brand"
+              >
+                <svg
+                  class="h-5 w-5"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  aria-hidden="true"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"
+                  />
+                </svg>
+              </span>
+              <div>
+                <p class="text-sm font-bold text-ink">Painless Rotary Tech</p>
+                <p class="text-xs text-slate-500">Class-B Sterilization</p>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-3">
+              <span
+                class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-brand-soft text-brand"
+              >
+                <svg
+                  class="h-5 w-5"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  aria-hidden="true"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
+                  />
+                </svg>
+              </span>
+              <div>
+                <p class="text-sm font-bold text-ink">Same-Day Relief</p>
+                <p class="text-xs text-slate-500">Emergency toothache slots</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Placeholder anchors for Steps 4 & 5 -->
+      <!-- ================= TREATMENTS SECTION ================= -->
+      <section
+        id="treatments"
+        class="border-t border-slate-100 bg-white py-16 sm:py-20"
+      >
+        <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div
+            class="flex flex-col justify-between gap-4 sm:flex-row sm:items-end"
+          >
+            <div class="max-w-2xl">
+              <p class="text-xs font-bold uppercase tracking-wider text-brand">
+                Transparent Care & Pricing
+              </p>
+              <h2
+                class="mt-2 text-3xl font-extrabold tracking-tight text-ink sm:text-4xl"
+              >
+                Popular Dental Treatments
+              </h2>
+              <p class="mt-3 text-base text-slate-600">
+                Upfront price ranges with zero hidden consultation add-ons. Tap
+                any treatment to add it to your instant cost estimate.
+              </p>
+            </div>
+            <a
+              href="#estimate"
+              class="inline-flex shrink-0 items-center gap-1.5 text-sm font-bold text-brand transition hover:text-brand-dark"
+            >
+              Open Full Cost Estimator
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+
+          <!-- Populated dynamically from data.js -->
+          <div
+            id="treatments-grid"
+            class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3"
+          ></div>
+        </div>
+      </section>
+
+      <!-- ================= ESTIMATE & BOOKING SECTION ================= -->
+      <section
+        id="estimate"
+        class="border-t border-slate-100 bg-brand-soft/60 py-16 sm:py-20"
+      >
+        <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div class="max-w-2xl">
+            <p class="text-xs font-bold uppercase tracking-wider text-brand">
+              Instant Quote & Slot Reservation
+            </p>
+            <h2
+              class="mt-2 text-3xl font-extrabold tracking-tight text-ink sm:text-4xl"
+            >
+              Estimate Your Cost & Book on WhatsApp
+            </h2>
+            <p class="mt-3 text-base text-slate-600">
+              Select one or more treatments, pick a convenient date and time
+              slot, and send your pre-filled appointment request directly to our
+              clinic desk.
+            </p>
+          </div>
+
+          <div class="mt-10 grid items-start gap-8 lg:grid-cols-12">
+            <!-- Left Column: Treatments, Add-ons & Slot Picker -->
+            <div class="space-y-6 lg:col-span-7">
+              <!-- Step A: Treatment Selection -->
+              <div
+                class="rounded-3xl border border-slate-200/90 bg-white p-6 shadow-xs sm:p-7"
+              >
+                <div class="flex items-center justify-between gap-2">
+                  <h3 class="text-lg font-extrabold text-ink">
+                    1. Select Treatments
+                  </h3>
+                  <button
+                    id="clear-estimate-btn"
+                    type="button"
+                    class="text-xs font-semibold text-slate-500 transition hover:text-brand"
+                  >
+                    Reset selection
+                  </button>
+                </div>
+                <p class="mt-1 text-xs text-slate-500">
+                  Choose one or multiple procedures to calculate an estimated
+                  range.
+                </p>
+
+                <!-- Populated from TREATMENTS in data.js -->
+                <div
+                  id="estimator-treatments-list"
+                  class="mt-5 grid gap-3 sm:grid-cols-2"
+                ></div>
+
+                <!-- Optional Diagnostics / Priority Add-ons -->
+                <div class="mt-6 border-t border-slate-100 pt-5">
+                  <p
+                    class="text-xs font-bold uppercase tracking-wide text-slate-500"
+                  >
+                    Optional Diagnostics & Priority
+                  </p>
+                  <div
+                    id="estimator-addons-list"
+                    class="mt-3 grid gap-3 sm:grid-cols-2"
+                  ></div>
+                </div>
+              </div>
+
+              <!-- Step B: Date & Time Slot Selection -->
+              <div
+                class="rounded-3xl border border-slate-200/90 bg-white p-6 shadow-xs sm:p-7"
+              >
+                <h3 class="text-lg font-extrabold text-ink">
+                  2. Pick Preferred Date & Time
+                </h3>
+                <p class="mt-1 text-xs text-slate-500">
+                  Clinic open Mon–Sat. Sunday slots available for dental
+                  emergencies.
+                </p>
+
+                <!-- Date Pills -->
+                <div class="mt-5">
+                  <p class="text-xs font-semibold text-slate-600">
+                    Preferred Day
+                  </p>
+                  <div
+                    id="booking-dates"
+                    class="mt-2.5 grid grid-cols-3 gap-2.5 sm:grid-cols-6"
+                  ></div>
+                </div>
+
+                <!-- Time Slot Pills -->
+                <div class="mt-6">
+                  <p class="text-xs font-semibold text-slate-600">
+                    Available Time Slots
+                  </p>
+                  <div id="booking-slots" class="mt-3 space-y-4"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Column: Sticky Live Summary & WhatsApp Form -->
+            <div class="lg:sticky lg:top-24 lg:col-span-5">
+              <div
+                class="rounded-3xl border border-teal-200/90 bg-white p-6 shadow-md sm:p-7"
+              >
+                <div
+                  class="flex items-center justify-between border-b border-slate-100 pb-4"
+                >
+                  <div>
+                    <p
+                      class="text-xs font-bold uppercase tracking-wider text-brand"
+                    >
+                      Estimated Total
+                    </p>
+                    <p
+                      id="estimate-total"
+                      class="mt-1 text-3xl font-extrabold tracking-tight text-ink"
+                    >
+                      ₹0
+                    </p>
+                  </div>
+                  <span
+                    id="estimate-count"
+                    class="rounded-full bg-brand-soft px-3 py-1 text-xs font-bold text-brand"
+                  >
+                    0 selected
+                  </span>
+                </div>
+
+                <!-- Selected Items & Slot Preview -->
+                <div
+                  class="mt-4 space-y-2.5 rounded-2xl bg-slate-50 p-4 text-xs"
+                >
+                  <div class="flex items-start justify-between gap-3">
+                    <span class="font-semibold text-slate-500"
+                      >Procedures:</span
+                    >
+                    <span
+                      id="summary-treatments"
+                      class="text-right font-semibold text-ink"
+                    >
+                      None selected yet
+                    </span>
+                  </div>
+                  <div class="flex items-start justify-between gap-3">
+                    <span class="font-semibold text-slate-500"
+                      >Preferred Slot:</span
+                    >
+                    <span
+                      id="summary-slot"
+                      class="text-right font-semibold text-ink"
+                    >
+                      Select a day & time
+                    </span>
+                  </div>
+                </div>
+
+                <!-- Lightweight Patient Form (No sensitive medical history) -->
+                <form id="booking-form" class="mt-5 space-y-4" novalidate>
+                  <div>
+                    <label
+                      for="patient-name"
+                      class="block text-xs font-bold text-ink"
+                    >
+                      Your Full Name <span class="text-rose-600">*</span>
+                    </label>
+                    <input
+                      id="patient-name"
+                      name="patientName"
+                      type="text"
+                      autocomplete="name"
+                      placeholder="e.g., Aarav Sharma"
+                      required
+                      class="mt-1.5 w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-ink placeholder:text-slate-400 focus:border-brand focus:outline-2 focus:outline-brand/20"
+                    />
+                  </div>
+
+                  <div>
+                    <label
+                      for="patient-phone"
+                      class="block text-xs font-bold text-ink"
+                    >
+                      WhatsApp / Mobile Number
+                      <span class="text-rose-600">*</span>
+                    </label>
+                    <input
+                      id="patient-phone"
+                      name="patientPhone"
+                      type="tel"
+                      autocomplete="tel"
+                      placeholder="e.g., +91 98765 43210"
+                      required
+                      class="mt-1.5 w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-ink placeholder:text-slate-400 focus:border-brand focus:outline-2 focus:outline-brand/20"
+                    />
+                  </div>
+
+                  <div>
+                    <label
+                      for="patient-note"
+                      class="block text-xs font-bold text-ink"
+                    >
+                      Visit Preference
+                      <span class="font-normal text-slate-400">(Optional)</span>
+                    </label>
+                    <input
+                      id="patient-note"
+                      name="patientNote"
+                      type="text"
+                      placeholder="e.g., First consultation / evening preferred"
+                      class="mt-1.5 w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-ink placeholder:text-slate-400 focus:border-brand focus:outline-2 focus:outline-brand/20"
+                    />
+                  </div>
+
+                  <!-- Inline Validation Banner -->
+                  <p
+                    id="booking-error"
+                    role="alert"
+                    class="hidden rounded-xl border border-rose-200 bg-rose-50 px-3.5 py-2.5 text-xs font-semibold text-rose-700"
+                  ></p>
+
+                  <!-- Primary WhatsApp CTA -->
+                  <button
+                    id="whatsapp-book-btn"
+                    type="submit"
+                    class="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-brand px-5 py-3.5 text-sm font-bold text-white shadow-sm transition hover:bg-brand-dark focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+                  >
+                    <svg
+                      class="h-5 w-5"
+                      viewBox="0 0 24 24"
+                      fill="currentColor"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M12.03 2C6.51 2 2.03 6.48 2.03 12c0 1.77.46 3.49 1.34 5.01L2 22l5.12-1.34A9.96 9.96 0 0012.03 22c5.52 0 10-4.48 10-10S17.55 2 12.03 2zm5.82 14.12c-.25.7-1.45 1.34-2 1.42-.51.08-1.17.11-1.89-.12-.44-.14-1-.33-1.72-.64-3.03-1.31-5.01-4.38-5.16-4.58-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.06-2.52.28-.3.61-.38.81-.38h.58c.19 0 .44-.07.69.53.25.6.86 2.1.94 2.25.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.4-.46.53-.15.15-.31.31-.13.61.18.3.79 1.3 1.7 2.11 1.17 1.04 2.15 1.37 2.45 1.52.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.68-.15.28.1 1.77.83 2.07.98.3.15.5.23.58.35.08.13.08.73-.17 1.43z"
+                      />
+                    </svg>
+                    Send Booking on WhatsApp
+                  </button>
+
+                  <!-- Desktop-friendly Secondary Action -->
+                  <button
+                    id="copy-summary-btn"
+                    type="button"
+                    class="inline-flex w-full items-center justify-center rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-xs font-semibold text-slate-600 transition hover:bg-slate-50 hover:text-ink"
+                  >
+                    Copy Estimate & Slot Summary
+                  </button>
+                </form>
+
+                <p
+                  class="mt-4 text-center text-[11px] leading-relaxed text-slate-500"
+                >
+                  Ballpark estimate only. Exact treatment plan is confirmed
+                  after clinical examination.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= DOCTORS SECTION ================= -->
+      <section
+        id="doctors"
+        class="border-t border-slate-100 bg-white py-16 sm:py-20"
+      >
+        <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div class="max-w-2xl">
+            <p class="text-xs font-bold uppercase tracking-wider text-brand">
+              Specialist-Led Care
+            </p>
+            <h2
+              class="mt-2 text-3xl font-extrabold tracking-tight text-ink sm:text-4xl"
+            >
+              Meet Your Dental Specialists
+            </h2>
+            <p class="mt-3 text-base text-slate-600">
+              Every procedure is performed by MDS-qualified specialists using
+              digital 3D diagnostics and hospital-grade Class-B sterilization.
+            </p>
+          </div>
+
+          <!-- Populated dynamically from data.js -->
+          <div id="doctors-grid" class="mt-10 grid gap-6 lg:grid-cols-2"></div>
+
+          <!-- Clinical Hygiene Strip -->
+          <div
+            class="mt-8 grid gap-4 rounded-2xl border border-slate-200/90 bg-slate-50/80 p-5 sm:grid-cols-3 sm:p-6"
+          >
+            <div>
+              <p class="text-sm font-bold text-ink">4-Step Class-B Autoclave</p>
+              <p class="mt-1 text-xs leading-relaxed text-slate-600">
+                Every instrument pouch is sealed, heat-sterilized, and opened
+                chairside in front of you.
+              </p>
+            </div>
+            <div>
+              <p class="text-sm font-bold text-ink">
+                Low-Radiation Digital X-Rays
+              </p>
+              <p class="mt-1 text-xs leading-relaxed text-slate-600">
+                Instant chairside RVG imaging with up to 80% lower radiation
+                than conventional film.
+              </p>
+            </div>
+            <div>
+              <p class="text-sm font-bold text-ink">
+                No-Rush 30-Min Appointments
+              </p>
+              <p class="mt-1 text-xs leading-relaxed text-slate-600">
+                Staggered scheduling keeps waiting times under 10 minutes and
+                gives time for every question.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= REVIEWS & CLINIC LOCATION ================= -->
+      <section
+        id="reviews"
+        class="border-t border-slate-100 bg-slate-50/70 py-16 sm:py-20"
+      >
+        <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div
+            class="flex flex-col justify-between gap-4 sm:flex-row sm:items-end"
+          >
+            <div class="max-w-2xl">
+              <p class="text-xs font-bold uppercase tracking-wider text-brand">
+                Patient Stories
+              </p>
+              <h2
+                class="mt-2 text-3xl font-extrabold tracking-tight text-ink sm:text-4xl"
+              >
+                Trusted by 420+ Patients in Bengaluru
+              </h2>
+            </div>
+            <div
+              class="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-semibold text-ink shadow-xs"
+            >
+              <span class="text-amber-500" aria-hidden="true">★★★★★</span>
+              <span>4.9 Average on Google</span>
+            </div>
+          </div>
+
+          <!-- Populated dynamically from data.js -->
+          <div id="reviews-grid" class="mt-10 grid gap-6 md:grid-cols-3"></div>
+
+          <!-- Clinic Location & Hours Card -->
+          <div
+            class="mt-12 overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-xs"
+          >
+            <div class="grid items-center gap-6 p-6 sm:p-8 lg:grid-cols-12">
+              <div class="lg:col-span-7">
+                <span
+                  class="inline-flex items-center rounded-full bg-brand-soft px-3 py-1 text-xs font-bold text-brand"
+                >
+                  Visit Our Clinic
+                </span>
+                <h3
+                  data-clinic-name
+                  class="mt-3 text-2xl font-extrabold text-ink"
+                >
+                  Aura Dental Studio
+                </h3>
+                <p
+                  data-clinic-address
+                  class="mt-2 text-sm text-slate-600 sm:text-base"
+                >
+                  100 Feet Road, Indiranagar, Bengaluru 560038
+                </p>
+
+                <div class="mt-5 grid gap-3 sm:grid-cols-2">
+                  <div class="rounded-xl bg-slate-50 p-3.5">
+                    <p
+                      class="text-xs font-semibold uppercase tracking-wide text-slate-500"
+                    >
+                      Clinic Hours
+                    </p>
+                    <p
+                      data-clinic-hours-card
+                      class="mt-1 text-sm font-bold text-ink"
+                    >
+                      Mon–Sat: 9:30 AM – 8:00 PM
+                    </p>
+                    <p class="mt-0.5 text-xs text-slate-500">
+                      Sunday: By prior emergency appointment
+                    </p>
+                  </div>
+                  <div class="rounded-xl bg-slate-50 p-3.5">
+                    <p
+                      class="text-xs font-semibold uppercase tracking-wide text-slate-500"
+                    >
+                      Easy Access
+                    </p>
+                    <p class="mt-1 text-sm font-bold text-ink">
+                      5 mins from Indiranagar Metro
+                    </p>
+                    <p class="mt-0.5 text-xs text-slate-500">
+                      Dedicated basement patient parking
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div
+                class="flex flex-col gap-3 rounded-2xl border border-teal-100 bg-brand-soft/60 p-5 sm:p-6 lg:col-span-5"
+              >
+                <p class="text-sm font-bold text-ink">
+                  Need directions or a quick callback?
+                </p>
+                <p class="text-xs leading-relaxed text-slate-600">
+                  Open Google Maps for turn-by-turn navigation or message our
+                  front desk directly on WhatsApp.
+                </p>
+                <a
+                  data-clinic-map
+                  href="https://maps.google.com/?q=Indiranagar+Bengaluru"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="mt-1 inline-flex items-center justify-center gap-2 rounded-xl bg-brand px-5 py-3 text-sm font-semibold text-white shadow-xs transition hover:bg-brand-dark"
+                >
+                  Open in Google Maps
+                  <span aria-hidden="true">↗</span>
+                </a>
+                <a
+                  data-clinic-phone
+                  href="tel:+919876543210"
+                  class="inline-flex items-center justify-center rounded-xl border border-slate-300 bg-white px-5 py-2.5 text-sm font-semibold text-ink transition hover:bg-slate-50"
+                >
+                  Call +91 98765 43210
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="border-t border-slate-800 bg-ink text-slate-300">
+      <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
+        <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+          <div class="sm:col-span-2">
+            <div class="flex items-center gap-2.5">
+              <span
+                class="flex h-9 w-9 items-center justify-center rounded-xl bg-brand text-white"
+                aria-hidden="true"
+              >
+                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 3c-3.3 0-5.7 2.2-5.7 5.3 0 2.4 1 4.4 1.7 7.1.5 1.9 1 3.6 2.1 3.6.9 0 1.3-1.7 1.9-3.2.6 1.5 1 3.2 1.9 3.2 1.1 0 1.6-1.7 2.1-3.6.7-2.7 1.7-4.7 1.7-7.1C17.7 5.2 15.3 3 12 3z"
+                  />
+                </svg>
+              </span>
+              <span class="text-lg font-extrabold text-white"
+                >Aura Dental Studio</span
+              >
+            </div>
+            <p class="mt-3 max-w-md text-sm leading-relaxed text-slate-400">
+              Modern, pain-free preventive, cosmetic, and restorative dentistry
+              with transparent upfront estimates and 60-second WhatsApp
+              scheduling.
+            </p>
+          </div>
+
+          <div>
+            <p class="text-xs font-bold uppercase tracking-wider text-white">
+              Quick Links
+            </p>
+            <ul class="mt-3 space-y-2 text-sm text-slate-400">
+              <li>
+                <a href="#treatments" class="transition hover:text-white"
+                  >Treatments & Pricing</a
+                >
+              </li>
+              <li>
+                <a href="#estimate" class="transition hover:text-white"
+                  >Cost Estimator</a
+                >
+              </li>
+              <li>
+                <a href="#doctors" class="transition hover:text-white"
+                  >Our Specialists</a
+                >
+              </li>
+              <li>
+                <a href="#reviews" class="transition hover:text-white"
+                  >Patient Reviews</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <p class="text-xs font-bold uppercase tracking-wider text-white">
+              Contact & Hours
+            </p>
+            <ul class="mt-3 space-y-2 text-sm text-slate-400">
+              <li data-footer-address>100 Feet Road, Indiranagar, Bengaluru</li>
+              <li data-footer-hours>Mon–Sat: 9:30 AM – 8:00 PM</li>
+              <li>
+                <a
+                  data-clinic-phone
+                  href="tel:+919876543210"
+                  class="font-semibold text-teal-400 hover:text-teal-300"
+                >
+                  Call +91 98765 43210
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div
+          class="mt-10 flex flex-col items-center justify-between gap-3 border-t border-slate-800 pt-6 text-xs text-slate-500 sm:flex-row"
+        >
+          <p>© 2026 Aura Dental Studio. Demo website concept.</p>
+          <p>
+            Designed & built by
+            <a
+              href="https://github.com/Nitant06"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="font-semibold text-slate-300 underline decoration-slate-600 underline-offset-4 hover:text-white"
+            >
+              Nitant
+            </a>
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ================= STICKY MOBILE ACTION BAR ================= -->
+    <div
+      class="fixed inset-x-0 bottom-0 z-30 border-t border-slate-200 bg-white/95 p-3 shadow-lg backdrop-blur-md md:hidden"
+    >
+      <div class="mx-auto grid max-w-md grid-cols-2 gap-2.5">
+        <a
+          data-clinic-phone
+          href="tel:+919876543210"
+          class="inline-flex items-center justify-center rounded-xl border border-slate-300 bg-white px-3 py-2.5 text-xs font-bold text-ink transition active:bg-slate-100"
+        >
+          Call Clinic
+        </a>
+        <a
+          href="#estimate"
+          class="inline-flex items-center justify-center gap-1.5 rounded-xl bg-brand px-3 py-2.5 text-xs font-bold text-white shadow-xs transition active:bg-brand-dark"
+        >
+          Book on WhatsApp
+        </a>
+      </div>
+    </div>
+
+    <script type="module" src="./js/app.js"></script>
+  </body>
+</html>

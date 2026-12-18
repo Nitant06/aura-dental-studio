@@ -1,0 +1,22 @@
+{
+  "name": "aura-dental-studio",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev:css": "npx @tailwindcss/cli -i ./src/input.css -o ./public/css/output.css --watch",
+    "build:css": "npx @tailwindcss/cli -i ./src/input.css -o ./public/css/output.css --minify",
+    "preview": "npx wrangler dev",
+    "deploy": "npm run build:css && npx wrangler deploy"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5",
+    "wrangler": "^4.172.1"
+  }
+}
